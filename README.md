@@ -8,6 +8,4 @@ The project is done with python using the libs:
 - **pystray** for managing the application on the windows tray.
 
 ## See how it works
-
-https://github.com/pireslopesvinicius/eye-saver/tree/main/assets/eye-saver-video.mp4
-
+![](https://github.com/pireslopesvinicius/eye-saver/tree/main/assets/eye-saver-video.mp4)
