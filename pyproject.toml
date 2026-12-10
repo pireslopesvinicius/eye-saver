@@ -1,0 +1,21 @@
+[project]
+name = "eye-saver"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vinícius Pires Lopes", email = "pireslopesvinicius@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=13.0.0",
+    "pyinstaller>=6.22.3",
+    "pystray>=0.19.5",
+]
+
+[project.scripts]
+eye-saver = "eye_saver:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"

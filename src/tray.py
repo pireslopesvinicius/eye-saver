@@ -1,6 +1,5 @@
 import pystray
 import sys
-from PIL import Image
 from constants import TRAY_IMG, MENU_OPTIONS, APP_NAME, MODES
 from core import set_light_mode, run_check
 from variables import set_current_mode, stop_app

@@ -1,8 +1,14 @@
-import os
+import sys
+from pathlib import Path
 from PIL import Image
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-ICON_PATH = os.path.join(BASE_DIR, "icon.png")
+if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS"):
+    BASE_DIR = Path(sys._MEIPASS)
+else:
+    BASE_DIR = Path(__file__).resolve().parent.parent
+
+
+ICON_PATH = BASE_DIR / "assets" / "icon.png"
 
 
 PAUSE_SECONDS = 600
