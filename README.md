@@ -16,16 +16,20 @@ https://github.com/user-attachments/assets/85d7a880-b156-43d0-9b2b-86105861a906
 
 ## Instructions for testing & building it
 # Testing
-- git clone https://github.com/pireslopesvinicius/eye-saver.git
-- cd [directory_name]
-- uv sync
-- cd src/
-- uv run main.py
+```bash
+git clone https://github.com/pireslopesvinicius/eye-saver.git
+cd [directory_name]
+uv sync
+cd src/
+uv run main.py
+```
 
 # Build
-- git clone https://github.com/pireslopesvinicius/eye-saver.git
-- cd [directory_name]
-- uv sync
-- pyinstaller eye_saver.spec
-- in the dist/Eye Saver is the executable problem
-- click / execute "Eye Saver".exe (if on windows)
+```bash
+git clone https://github.com/pireslopesvinicius/eye-saver.git
+cd [directory_name]
+uv sync
+pyinstaller eye_saver.spec
+in the dist/Eye Saver is the executable problem
+click / execute "Eye Saver".exe (if on windows)
+```
