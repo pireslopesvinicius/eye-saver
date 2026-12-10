@@ -30,6 +30,6 @@ git clone https://github.com/pireslopesvinicius/eye-saver.git
 cd [directory_name]
 uv sync
 pyinstaller eye_saver.spec
-in the dist/Eye Saver is the executable problem
-click / execute "Eye Saver".exe (if on windows)
 ```
+Done! Now in the dist/Eye Saver is the **executable program**.
+Click to execute it (.exe if windows)
