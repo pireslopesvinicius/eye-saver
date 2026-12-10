@@ -1,0 +1,5 @@
+# Python related 
+__pycache__/
+.venv/
+build/
+dist/
