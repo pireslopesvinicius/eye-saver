@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/85d7a880-b156-43d0-9b2b-86105861a906
 
 
 ## Instructions for testing & building it
-# Testing
+### Testing
 ```bash
 git clone https://github.com/pireslopesvinicius/eye-saver.git
 cd [directory_name]
@@ -24,7 +24,7 @@ cd src/
 uv run main.py
 ```
 
-# Build
+### Build
 ```bash
 git clone https://github.com/pireslopesvinicius/eye-saver.git
 cd [directory_name]
