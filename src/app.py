@@ -2,7 +2,7 @@ import time
 import tray
 import sys
 from constants import PAUSE_SECONDS
-from variables import get_app_running
+from variables import get_stop_app_event
 from core import run_check
 
 
@@ -12,8 +12,14 @@ def initialize():
 
 def run_app():
     initialize()
-    while get_app_running():
+
+    stop_app = get_stop_app_event()
+    while not stop_app.is_set():
         run_check()
-        time.sleep(PAUSE_SECONDS)
+
+        has_stopped = stop_app.wait(timeout=PAUSE_SECONDS)
+
+        if has_stopped:
+            break
 
     sys.exit()

@@ -2,6 +2,7 @@ import sys
 from pathlib import Path
 from PIL import Image
 
+
 if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS"):
     BASE_DIR = Path(sys._MEIPASS)
 else:

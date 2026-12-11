@@ -1,8 +1,9 @@
+import threading
 from constants import MODES
 
 # Variables
 _current_mode = MODES['auto']
-_app_running = True
+_stop_app_event = threading.Event()
 
 
 # Setters and getters
@@ -16,8 +17,8 @@ def set_current_mode(mode):
     
     _current_mode = mode
 
-def get_app_running():
-    return _app_running
+def get_stop_app_event():
+    return _stop_app_event
 
 def stop_app():
-    _app_running = False
+    _stop_app_event.set()
