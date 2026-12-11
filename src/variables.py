@@ -12,6 +12,8 @@ def get_current_mode():
 
 
 def set_current_mode(mode):
+    global _current_mode
+    
     if mode not in MODES.values():
         raise Exception(f'Tried to set a unexisting mode: {mode}!')
     

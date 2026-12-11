@@ -16,15 +16,14 @@ def _on_tray_click(icon, query):
         set_light_mode('dark')
         set_current_mode(MODES['manual'])
     elif str(query) == MENU_OPTIONS['exit']:
-        icon.stop()
         stop_app()
+        icon.stop()
 
-
-def initialize():
+def initialize(loop):
     tray_app = pystray.Icon(APP_NAME, TRAY_IMG, APP_NAME, menu=pystray.Menu(
         pystray.MenuItem(MENU_OPTIONS['auto'], _on_tray_click),
         pystray.MenuItem(MENU_OPTIONS['light'], _on_tray_click),
         pystray.MenuItem(MENU_OPTIONS['dark'], _on_tray_click),
         pystray.MenuItem(MENU_OPTIONS['exit'], _on_tray_click)
     ))
-    tray_app.run()
+    tray_app.run(setup=loop)
