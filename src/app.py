@@ -1,12 +1,13 @@
 import time
 import tray
 import sys
-from constants import PAUSE_SECONDS
-from variables import get_stop_app_event
-from core import run_check
+from src.constants import PAUSE_SECONDS
+from src.variables import get_stop_app_event
+from src.core import run_check
+from typing import Any
 
 
-def app_loop(icon):
+def app_loop(icon: Any):
     icon.visible = True
     stop_app = get_stop_app_event()
 

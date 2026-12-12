@@ -1,11 +1,13 @@
 import pystray
 import sys
-from constants import TRAY_IMG, MENU_OPTIONS, APP_NAME, MODES
-from core import set_light_mode, run_check
-from variables import set_current_mode, stop_app
+from src.constants import TRAY_IMG, MENU_OPTIONS, APP_NAME, MODES
+from src.core import set_light_mode, run_check
+from src.variables import set_current_mode, stop_app
+from typing import Any
+from collections.abc import Callable
 
 
-def _on_tray_click(icon, query):
+def _on_tray_click(icon: Any, query: Any):
     if str(query) == MENU_OPTIONS['auto']:
         set_current_mode(MODES['auto'])
         run_check()
@@ -19,7 +21,7 @@ def _on_tray_click(icon, query):
         stop_app()
         icon.stop()
 
-def initialize(loop):
+def initialize(loop: Callable[[Any], None]):
     tray_app = pystray.Icon(APP_NAME, TRAY_IMG, APP_NAME, menu=pystray.Menu(
         pystray.MenuItem(MENU_OPTIONS['auto'], _on_tray_click),
         pystray.MenuItem(MENU_OPTIONS['light'], _on_tray_click),

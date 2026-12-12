@@ -1,9 +1,9 @@
 import winreg as wr
 import ctypes
 from pathlib import Path
-from constants import MODES
-from variables import get_current_mode
-from utils import is_day, is_night
+from src.constants import MODES
+from src.variables import get_current_mode
+from src.utils import is_day, is_night
 
 path = r'SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize'
 
@@ -23,7 +23,7 @@ def get_current_light_mode():
     return 'dark'
 
 
-def set_light_mode(mode):
+def set_light_mode(mode: str):
     with wr.OpenKeyEx(location, path, 0, wr.KEY_SET_VALUE) as key:
         value = 1 if mode == 'light' else 0
         wr.SetValueEx(key, 'SystemUsesLightTheme', 0, wr.REG_DWORD, value)

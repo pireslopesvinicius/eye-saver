@@ -1,4 +1,4 @@
-from app import run_app
+from src.app import run_app
 
 
 def main():

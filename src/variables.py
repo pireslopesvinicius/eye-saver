@@ -1,5 +1,5 @@
 import threading
-from constants import MODES
+from src.constants import MODES
 
 # Variables
 _current_mode = MODES['auto']
@@ -11,7 +11,7 @@ def get_current_mode():
     return _current_mode
 
 
-def set_current_mode(mode):
+def set_current_mode(mode: str):
     global _current_mode
     
     if mode not in MODES.values():

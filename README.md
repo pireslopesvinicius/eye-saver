@@ -21,7 +21,7 @@ git clone https://github.com/pireslopesvinicius/eye-saver.git
 cd [directory_name]
 uv sync
 cd src/
-uv run main.py
+uv run -m src.main
 ```
 
 ### Build
