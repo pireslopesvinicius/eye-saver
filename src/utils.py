@@ -3,7 +3,9 @@ from datetime import datetime
 
 def is_day():
     now = datetime.now()
-    if now.hour >= 6 and now.hour <= 18:
+    now_hours = now.hour + now.minute / 60
+
+    if now_hours >= 6 and now_hours <= 18:
         return True
 
     return False
