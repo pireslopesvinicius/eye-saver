@@ -12,7 +12,7 @@ else:
 ICON_PATH = BASE_DIR / "assets" / "icon.png"
 
 
-PAUSE_SECONDS = 600
+PAUSE_SECONDS = 60
 
 # Tray
 TRAY_IMG = Image.open(ICON_PATH)
